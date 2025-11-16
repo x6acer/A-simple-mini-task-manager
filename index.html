@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Project-2</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1><b>Task</b><strong>Manager</strong></h1>
+            <ul>
+                <li><a href="#div">Home</a></li>
+                <li><a href="#div2">Task-list</a></li>
+                <li><a href="#div3">About</a></li>
+            </ul>
+        </header>
+        <hr />
+        <div class="div" id="div">
+            <h2 class="first-h2">Manage All Your Task In One Place Efficiently.</h2>
+            <p>
+                Manage your work, timelines and team mates all at once. Set and follow timeline, assigned task and keep
+                your them in check.
+            </p>
+            <div class="lk">
+                <a href="#div1" class="get">Get started</a>
+                <a href="#div3" class="how">How it works</a>
+            </div>
+            <img
+                src="https://cdn.pixabay.com/photo/2017/05/09/13/33/laptop-2298286_1280.png"
+                alt="refresh cuz' there's an image here" />
+        </div>
+        <div class="div1" id="div1">
+            <h2 class="second-h2">Task Entry</h2>
+            <form id="task-form">
+                <label for="title">Task Title:</label>
+                <input type="text" id="title" name="title" placeholder="e.g Munir's To-Do" required /><br />
+
+                <label for="description">Description:</label>
+                <textarea id="description" name="description" placeholder="Optional"></textarea><br />
+
+                <label for="start">Start Date:</label>
+                <input type="date" id="start" name="start" />
+
+                <label for="due">Due Date:</label>
+                <input type="date" id="due" name="due" /><br />
+
+                <label for="reminder">Reminder:</label>
+                <input type="datetime-local" id="reminder" name="reminder" />
+
+                <label for="priority">Priority:</label>
+                <select id="priority" name="priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                    <option>Urgent</option></select
+                ><br />
+                <label for="stat">Status:</label>
+                <select id="stat" name="status">
+                    <option>To Do</option>
+                    <option>In Progress</option>
+                    <option>Completed</option>
+                    <option>Blocked</option>
+                </select>
+                <label for="assign">Assignee:</label>
+                <input type="text" id="assign" name="assignee" placeholder="Assign to..." required /><br />
+                <label for="rec">Recurring Task:</label>
+                <select id="rec" name="recurring">
+                    <option>None</option>
+                    <option>Daily</option>
+                    <option>Weekly</option>
+                    <option>Monthly</option>
+                    <option>Custom</option>
+                </select>
+
+                <label for="type">Task Type:</label>
+                <select id="type" name="task type">
+                    <option></option>
+                    <option>Main</option>
+                    <option>Sub</option>
+                </select>
+                <button type="submit" class="add">Add Task</button>
+                <input type="reset" id="reset" />
+            </form>
+        </div>
+        <div class="div2" id="div2">
+            <h2 class="third-h2">Task List</h2>
+            <hr />
+            <div id="task-list"></div>
+            <p id="counter">0 tasks left</p>
+        </div>
+        <div class="overlay" id="overlay"></div>
+        <div class="mode" id="edit-mode">
+            <div class="mode-header">
+                <h2>Edit Task</h2>
+                <button id="close-edit">&times;</button>
+            </div>
+            <form id="edit-form">
+                <input type="hidden" id="edit-index" />
+                <label>Task Title</label>
+                <input type="text" id="e-title" />
+                <label>Description</label>
+                <textarea id="e-description" name="description" placeholder="Optional"></textarea>
+                <label>Start Date</label>
+                <input type="date" id="e-dueDate" />
+                <label>Priority</label>
+                <select id="e-priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+                <button type="submit">Save Changes</button>
+            </form>
+        </div>
+        <div class="div3" id="div3">
+            <h2 class="fourth-h2">About</h2>
+        </div>
+        <footer>
+            <p class="footp">Copyright &copy; Acer 2025</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
